@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: "HydroNex - Smart Hydroponics Monitoring System",
   description:
     "Monitor and automate your hydroponic farm with AI-powered sensors for nutrients, irrigation, and climate control.",
-  manifest: "/manifest.json",
+  
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
