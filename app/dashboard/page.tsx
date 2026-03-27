@@ -21,7 +21,7 @@ import autoTable from "jspdf-autotable";
 // CONSTANTS
 // ─────────────────────────────────────────────────────────────────
 const WEATHER_KEY = "da9c9a41f3d8fa7cd8f1baabc864eeba";
-const HF_MODEL_URL = "https://yashwanth814-hydronex.hf.space/run/predict";
+const HF_MODEL_URL = "https://yashwanth814-hydronex-7861.hf.space/predict";
 
 const G = "#3ED598"; const B = "#60A5FA"; const P = "#A78BFA";
 const O = "#F59E0B"; const R = "#EF4444"; const T = "#2EC4B6";
